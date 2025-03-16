@@ -4,6 +4,8 @@ import numpy as np
 from embedding import generate_bert_embedding
 from faiss_search import load_product_data  # Import the function to load product data
 
+import utils.transport
+import utils.session
 # Load FAISS index
 def load_faiss_index():
     try:
